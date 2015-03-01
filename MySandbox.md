@@ -1,3 +1,6 @@
 [Home](Home)
 
-testing resting 123
+testing testing 123
+
+[Using Nikola and BZR](UsingNikolaAndBZR)
+
